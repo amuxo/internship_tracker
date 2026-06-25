@@ -1,0 +1,16 @@
+[
+    {
+        "company": "ABC Corp",
+        "role": "Software Engineer",
+        "location": "New York",
+        "status": "Applied",
+        "notes": "Initial contact made"
+    },
+    {
+        "company": "XYZ Inc",
+        "role": "Product Manager",
+        "location": "San Francisco",
+        "status": "Interview Scheduled",
+        "notes": "Follow-up email sent"
+    }
+]
